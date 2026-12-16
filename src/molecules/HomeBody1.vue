@@ -1,5 +1,7 @@
 <template>
 
+  <!-- This is to test merge in github with master branch 12/16/26 -->
+
     <div class="home-notes">
       <p>* Website and Menu are under construction.</p>
     </div>    
